@@ -1,25 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
   <title>Frontend Mentor | Article preview component</title>
-  
-  
+  <!-- Fuente -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+  <!-- Estilos -->
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-  Shift the overall look and feel by adding these wonderful 
-  touches to furniture in your home
-
-  Ever been in a room and felt like something was missing? Perhaps 
-  it felt slightly bare and uninviting. I’ve got some simple tips 
-  to help you make any room feel complete.
-
-  Michelle Appleton
-  28 Jun 2020
-
-  Share
+  <main class="main" >
+    <div class="card-img" >
+      <img  class="img1" src="./images/drawers.jpg" alt="">
+    </div>
+    <div class="card-info" >
+      <h2 class="titulo" >Shift the overall look and feel by adding these wonderful touches to furniture in your home</h2>
+      <p class="descripcion" >
+        Ever been in a room and felt like something was missing? Perhaps 
+        it felt slightly bare and uninviting. I’ve got some simple tips 
+        to help you make any room feel complete.
+      </p>
+      <div class="card-contacto">
+        <div class="contacto-info">
+          <img class="avatar" src="./images/avatar-michelle.jpg" alt="">
+          <div class="avatar-info">
+            <h3 class="name" >Michelle Appleton</h3>
+            <p class="age" >28 Jun 2020</p>
+          </div>
+        </div>
+        <div class="card-boton" id="boton_principal" >
+          <img class="icono" src="/images/icon-share.svg" alt="">
+        </div>
+        <div class="card-compartir"  id="caja_dos">
+          <div class="divi" >
+            <p class="p" >Share</p>
+            <img class="icon"  src="./images/icon-facebook.svg"alt="">
+            <img class="icon"  src="./images/icon-twitter.svg"alt="">
+            <img class="icon"  src="./images/icon-pinterest.svg"alt="">
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="/main.js" ></script>
 </body>
 </html>
